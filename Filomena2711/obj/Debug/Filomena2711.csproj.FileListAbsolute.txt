@@ -1,0 +1,7 @@
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\obj\Debug\Filomena2711.csproj.AssemblyReference.cache
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\obj\Debug\Filomena2711.csproj.CoreCompileInputs.cache
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\bin\Debug\Filomena2711.exe.config
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\bin\Debug\Filomena2711.exe
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\bin\Debug\Filomena2711.pdb
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\obj\Debug\Filomena2711.exe
+C:\Users\Filomena\source\repos\Filomena2711\Filomena2711\obj\Debug\Filomena2711.pdb
